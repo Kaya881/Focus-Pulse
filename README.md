@@ -2,7 +2,7 @@
 
 AI Study Analyzer is a Python-based application for monitoring study focus and fatigue using webcam-based face analytics, keyboard/mouse activity tracking, and AI-powered coaching suggestions.
 
-## Key Features
+## Key Features 
 
 - **Real-time face monitoring** using OpenCV Haar cascades
 - **Blink, head direction, and expression detection** to infer student attention
@@ -94,4 +94,5 @@ Press `q` to quit the camera window.
 
 ## License
 
-This project is provided as-is for educational and prototyping use.
+This project is provided as-is for 
+educational and prototyping use .
